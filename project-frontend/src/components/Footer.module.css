@@ -1,0 +1,77 @@
+.footer {
+  background-color: #7f1d1d;
+  color: white;
+  padding: 3rem 1rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.logoIcon {
+  background: white;
+  color: #7f1d1d;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.logoText {
+  background: white;
+  color: #7f1d1d;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+}
+
+.address {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.contactLink {
+  display: flex;
+  align-items: center;
+  font-size: 0.875rem;
+  text-decoration: none;
+  color: white;
+}
+
+.sectionTitle {
+  font-weight: 600;
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+}
+
+.linkList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.linkList li {
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.linkList a {
+  color: white;
+  text-decoration: none;
+}
+
+.linkList a:hover {
+  text-decoration: underline;
+}

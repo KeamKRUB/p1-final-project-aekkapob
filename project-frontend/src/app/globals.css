@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Prevent page-level horizontal scrollbar */
+html, body {
+  overflow-x: hidden;
+}
+
+/* Hide native scrollbars utility (cross-browser) */
+.no-scrollbar {
+	/* Firefox */
+	scrollbar-width: none;
+	/* IE 10+ and Edge Legacy */
+	-ms-overflow-style: none;
+    /* Prevent body from receiving horizontal overscroll */
+    overscroll-behavior-x: contain;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+	/* Chrome, Safari, Opera */
+	display: none;
+	width: 0;
+	height: 0;
+}
+
+/* Extra hardening (some browsers show minimal track) */
+.no-scrollbar::-webkit-scrollbar-track,
+.no-scrollbar::-webkit-scrollbar-thumb {
+  background: transparent;
+  border: none;
+}
+
