@@ -13,7 +13,7 @@ Install Node.js and npm. Follow the [backend setup guide](https://github.com/Kea
 ```bash
 git clone https://github.com/KeamKRUB/p1-final-project-aekkapob.git
 cd p1-final-project-aekkapob/project-frontend
-npm ci
+npm install
 ```
 
 Create a `.env.local` file in `project-frontend` with the backend URL.
